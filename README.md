@@ -15,13 +15,12 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-111111?style=for-the-badge&logo=mathworks&logoColor=70D470)
 
 > ### Active Builds
-> * 🧠 Distributed training & inference ([tensorlink](https://github.com/smartnodes-lab/tensorlink))
-> * 📡 1.42GHz Radiotelescope ([deepfield](https://github.com/mattjhawken/deepfield))
-> * 🌐 Modular peer-to-peer compute orchestration ([smartnodes](https://github.com/smartnodes-lab/smartnodes))
-> * 🤖 Cloud-free, private AI tools leveraging P2P and local compute ([tensorlink.io](https://github.com/mattjhawken/tensorlink.io))
+> * 🧠 Distributed model training & inference + private AI tools leveraging P2P and local compute ([tensorlink](https://github.com/smartnodes-lab/tensorlink))
 >   <a href="https://tensorlink.io" target="_blank">
 >     <img src="https://img.shields.io/badge/Demo-00cc66?logo=pytorch&logoColor=white&color=c11" alt="Try Live Demo"/>
 >   </a>
+> * 📡 1.42GHz Radiotelescope ([deepfield](https://github.com/mattjhawken/deepfield))
+> * 🌐 Modular peer-to-peer compute orchestration ([smartnodes](https://github.com/smartnodes-lab/smartnodes))
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=70D470)](https://linkedin.com/in/hawkenm)
 [![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=70D470)](mailto:smartnodes-lab@proton.me)
